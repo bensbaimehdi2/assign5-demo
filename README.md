@@ -7,4 +7,4 @@
 
 ![Linux Mint Logo](mint-logo.png)
 
-Visit the [Linux Mint Download Page](https://linuxmint.com/doanload.php)
+Visit the [Linux Mint Download Page](https://linuxmint.com/download.php)
